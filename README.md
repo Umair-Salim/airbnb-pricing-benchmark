@@ -33,9 +33,18 @@ That matters if you’re thinking of pricing near the top of the range. In 98119
 
 I compared the listing count, median, both endpoints, and sample status in SQL and Power BI for four selections. They covered a qualifying group, a group at exactly 15 listings, a thin sample, and a selection with zero matches. I also calculated the 98105 apartment quartiles from the 15 sorted prices and checked the figures after refreshing Power BI from SQL. [View the four reconciliation cases](data/validation.csv)
 
+## Project files
+
+- [Final editable Power BI report](report/AirbnbBenchmarkReport.pbix)
+- [Jupyter notebook for exploration and validation](scripts/AirbnbBenchmarkingEDA.ipynb)
+- [Source Listings CSV](data/source/listings.csv)
+- [Staging CSV used for SQL import](data/staging/listings_raw.csv)
+
+The CSVs contain rows from the historical listing snapshot. The notebook uses Windows authentication to connect to a local SQL Server.
+
 ## Reproduce the SQL benchmark
 
-1. Download the January 4, 2016 Listings CSV from [Seattle Airbnb Open Data](https://www.kaggle.com/datasets/airbnb/seattle) and place it at **data/source/listings.csv**.
+1. Use the included January 4, 2016 [Listings CSV](data/source/listings.csv).
 2. Run [scripts/extract_listings.py](scripts/extract_listings.py) with Python to create **data/staging/listings_raw.csv**.
 3. Set the bulk import path in [the SQL load script](sql/01_load_listings_raw.sql) to a location SQL Server can read and run the script.
 4. Run [the clean listing view](sql/model_ListingsClean.sql), followed by [the v2 benchmark and sensitivity view](sql/model_SegmentBenchmark_v2.sql).
@@ -45,3 +54,4 @@ I compared the listing count, median, both endpoints, and sample status in SQL a
 [Inside Airbnb](https://insideairbnb.com/get-the-data/) collected the listings. The historical CSV came from [Kaggle’s Seattle Airbnb Open Data release](https://www.kaggle.com/datasets/airbnb/seattle), which Kaggle labels CC0 1.0. I cleaned and aggregated the recorded asking prices. Fee inclusion is unverified.
 
 For a pricing decision today, I’d run the same comparison with current listings. To see what guests actually paid, I’d need booking data.
+

@@ -1,0 +1,40 @@
+{
+  "name": "Seattle Airbnb | Burgundy",
+  "dataColors": [
+    "#7C131A",
+    "#343A40",
+    "#60666B",
+    "#DDDFDC",
+    "#F4E8E7",
+    "#FFFFFF",
+    "#20252A",
+    "#FAFAF8"
+  ],
+  "background": "#FAFAF8",
+  "foreground": "#20252A",
+  "foregroundNeutralSecondary": "#60666B",
+  "tableAccent": "#7C131A",
+  "shapeStroke": "#DDDFDC",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#343A40"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#20252A"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#20252A"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 39,
+      "color": "#7C131A"
+    }
+  }
+}

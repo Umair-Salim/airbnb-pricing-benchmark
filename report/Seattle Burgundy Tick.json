@@ -1,0 +1,46 @@
+{
+  "name": "Seattle Airbnb | Burgundy",
+  "dataColors": [
+    "#7C131A",
+    "#343A40",
+    "#60666B",
+    "#DDDFDC",
+    "#F4E8E7",
+    "#FFFFFF",
+    "#20252A",
+    "#FAFAF8"
+  ],
+  "background": "#FAFAF8",
+  "foreground": "#20252A",
+  "foregroundNeutralSecondary": "#60666B",
+  "tableAccent": "#7C131A",
+  "shapeStroke": "#DDDFDC",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#343A40"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#20252A"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#20252A"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 39,
+      "color": "#7C131A"
+    }
+  },
+  "icons": {
+    "SeattleBurgundyTick": {
+      "description": "Burgundy tick",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMyAxMi41IEw5IDE4LjUgTDIxIDUuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN0MxMzFBIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg=="
+    }
+  }
+}

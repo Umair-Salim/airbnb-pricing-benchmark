@@ -1,0 +1,5 @@
+test_case,zipcode,property_type,comp_count,minimum_comps,sample_status,p25_usd,median_usd,p75_usd
+Qualifying,98101,Apartment,47,15,Benchmark available,142.50,171.00,237.00
+At threshold,98105,Apartment,15,15,Benchmark available,104.50,145.00,167.50
+Thin sample,98104,Apartment,11,15,Thin sample,,,
+Zero matches,98101,House,0,,No matching listings,,,
